@@ -5,7 +5,7 @@ import "antd/dist/reset.css";
 
 const boxStyle = {
 background: "#fafafa",
-textColor: "#000",
+color: "#000",
 border: "1px solid #d9d9d9",
 padding: 16,
 textAlign: "center",
